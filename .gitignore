@@ -1,0 +1,8 @@
+﻿# CodeFort public distribution repo
+# Only the README, assets and third-party notices. The source is not published.
+*.apk
+*.aab
+*.jks
+*.keystore
+.DS_Store
+Thumbs.db

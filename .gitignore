@@ -1,0 +1,57 @@
+# --- Build outputs ---
+/build
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+/captures
+.externalNativeBuild
+.cxx
+
+# --- Toolchain build artifacts ---
+# The native Node + esbuild archive is ~37 MB and is published as a release asset, not committed.
+# Rebuild it reproducibly with tools/build-toolchain.py. The manifest is small enough to keep so
+# the expected digests are reviewable in source.
+/dist/toolchain/*.tar.gz
+/dist/toolchain/*.tar.zst
+/dist/toolchain/*.deb
+
+# --- Gradle / Kotlin caches ---
+.gradle/
+.kotlin/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Local configuration & secrets ---
+local.properties
+.env
+.env.local
+debug.keystore
+my-upload-key.jks
+*.jks
+*.keystore
+
+# --- IDE ---
+.idea/
+*.iml
+*.hprof
+.DS_Store
+.vscode/
+
+# --- Tool / agent state (never commit) ---
+.antigravity/
+.freebuff/
+.commandcode/
+
+# --- Static hosting leftovers ---
+/public/
+
+# --- OS ---
+Thumbs.db
+desktop.ini
+
+# --- Bundled native runtime ---
+# 101 MB of third-party ELF binaries, unpacked from dist/toolchain by
+# tools/pack-toolchain-jnilibs.py before every build. Never committed.
+/app/src/main/jniLibs/

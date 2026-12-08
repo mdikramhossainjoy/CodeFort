@@ -73,7 +73,7 @@ Download the signed self-contained native Android ABI-split APK for your device 
       <td nowrap><code>CodeFort-v1.1-x86_64-release.apk</code></td>
       <td nowrap><code>1.1</code>&nbsp;(<code>versionCode&nbsp;2</code>)</td>
       <td nowrap><code>88.7&nbsp;MB</code>&nbsp;(<code>92,994,905</code>&nbsp;bytes)</td>
-      <td nowrap><code>x86_64</code>&nbsp;(Emulators&nbsp;/&nbsp;Chromebooks)</td>
+      <td nowrap><code>x86_64</code>&nbsp;(Emulators&nbsp;&amp;&nbsp;Chromebooks)</td>
       <td nowrap>RSA-4096&nbsp;(APK&nbsp;Sig&nbsp;v2&nbsp;&amp;&nbsp;v3)</td>
       <td nowrap><a href="https://github.com/mdikramhossainjoy/CodeFort/releases/download/v1.1/CodeFort-v1.1-x86_64-release.apk"><b>Download&nbsp;APK</b></a></td>
     </tr>
@@ -252,12 +252,12 @@ Every file, Git repository, SQLite conversation store, per-project AI memory gra
     <tr>
       <td nowrap><b>Native&nbsp;Python&nbsp;3.14&nbsp;&amp;&nbsp;Node&nbsp;24</b></td>
       <td nowrap>Bundled&nbsp;Offline</td>
-      <td nowrap>Self-contained native binaries in APK <code>nativeLibraryDir</code> (W^X-safe on Android 10–16): <b>Node&nbsp;24.23.0</b>, <b>npm&nbsp;12.2.3</b>, <b>esbuild&nbsp;0.28.2-1</b>, <b>CPython&nbsp;3.14.10-2</b>&nbsp;+&nbsp;<code>pip</code>, <b>Git&nbsp;2.56.1-1</b>, <b>ripgrep&nbsp;16.0.0</b>, and <b>BusyBox&nbsp;1.38.0-1</b>&nbsp;with&nbsp;JNI&nbsp;PTY.</td>
+      <td nowrap>Self-contained native binaries in APK <code>nativeLibraryDir</code> (W^X-safe on Android 10-16): <b>Node&nbsp;24.23.0</b>, <b>npm&nbsp;12.2.3</b>, <b>esbuild&nbsp;0.28.2-1</b>, <b>CPython&nbsp;3.14.10-2</b>&nbsp;+&nbsp;<code>pip</code>, <b>Git&nbsp;2.56.1-1</b>, <b>ripgrep&nbsp;16.0.0</b>, and <b>BusyBox&nbsp;1.38.0-1</b>&nbsp;with&nbsp;JNI&nbsp;PTY.</td>
     </tr>
     <tr>
       <td nowrap><b>Offline&nbsp;Support&nbsp;Bundle</b></td>
       <td nowrap>Bundled&nbsp;Offline</td>
-      <td nowrap>First-run local asset extraction installs Python stdlib/<code>pip</code>, <code>npm</code>&nbsp;CLI, <code>git-core</code>&nbsp;templates, and TLS CA certificates offline with zero required external binary downloads.</td>
+      <td nowrap>First-run local asset extraction installs Python stdlib and <code>pip</code>, <code>npm</code>&nbsp;CLI, <code>git-core</code>&nbsp;templates, and TLS CA certificates offline with zero required external binary downloads.</td>
     </tr>
     <tr>
       <td nowrap><b>VT100&nbsp;Terminal&nbsp;&amp;&nbsp;Daemons</b></td>

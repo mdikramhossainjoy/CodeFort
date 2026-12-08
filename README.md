@@ -9,8 +9,8 @@
 Create projects, edit code with live intelligence and breakpoints, run Python & JavaScript locally, manage Git branches and merges, inspect network/Playwright browser tests, and control multi-session VT100 terminals directly on your phone — with zero cloud lock-in, zero telemetry, and full project isolation.
 
 <p>
-  <a href="https://github.com/mdikramhossainjoy/CodeFort/releases/download/v1.1/CodeFort-v1.1-release.apk">
-    <img alt="Download APK" src="https://img.shields.io/badge/Download_APK-v1.1_(3.30_MB)-23543E?style=for-the-badge&logo=android&logoColor=white">
+  <a href="https://github.com/mdikramhossainjoy/CodeFort/releases/download/v1.1/CodeFort-v1.1-arm64-v8a-release.apk">
+    <img alt="Download ARM64 APK" src="https://img.shields.io/badge/Download_ARM64_APK-v1.1_(88.6_MB)-23543E?style=for-the-badge&logo=android&logoColor=white">
   </a>
   <a href="../../releases/latest">
     <img alt="Latest Release" src="https://img.shields.io/badge/Release-v1.1-1F4B37?style=for-the-badge">
@@ -39,7 +39,7 @@ Create projects, edit code with live intelligence and breakpoints, run Python & 
 
 ## Download & Install
 
-Download the signed universal Android APK from **[CodeFort v1.1 Release](../../releases/latest)**:
+Download the signed self-contained native Android ABI-split APK for your device from **[CodeFort v1.1 Release](../../releases/latest)** (`arm64-v8a` fits modern 64-bit phones):
 
 <table>
   <thead>
@@ -47,19 +47,35 @@ Download the signed universal Android APK from **[CodeFort v1.1 Release](../../r
       <th nowrap>Release&nbsp;Asset</th>
       <th nowrap>Version</th>
       <th nowrap>Size</th>
-      <th nowrap>Target&nbsp;ABIs</th>
+      <th nowrap>Target&nbsp;ABI</th>
       <th nowrap>Signature</th>
       <th nowrap>Direct&nbsp;Link</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td nowrap><code>CodeFort-v1.1-release.apk</code></td>
+      <td nowrap><code>CodeFort-v1.1-arm64-v8a-release.apk</code></td>
       <td nowrap><code>1.1</code>&nbsp;(<code>versionCode&nbsp;2</code>)</td>
-      <td nowrap><code>3.30&nbsp;MB</code>&nbsp;(<code>3,456,343</code>&nbsp;bytes)</td>
-      <td nowrap><code>arm64-v8a</code>, <code>armeabi-v7a</code>, <code>x86</code>, <code>x86_64</code></td>
+      <td nowrap><code>88.6&nbsp;MB</code>&nbsp;(<code>92,919,262</code>&nbsp;bytes)</td>
+      <td nowrap><code>arm64-v8a</code>&nbsp;(Modern&nbsp;Phones)</td>
       <td nowrap>RSA-4096&nbsp;(APK&nbsp;Sig&nbsp;v2&nbsp;&amp;&nbsp;v3)</td>
-      <td nowrap><a href="https://github.com/mdikramhossainjoy/CodeFort/releases/download/v1.1/CodeFort-v1.1-release.apk"><b>Download&nbsp;APK</b></a></td>
+      <td nowrap><a href="https://github.com/mdikramhossainjoy/CodeFort/releases/download/v1.1/CodeFort-v1.1-arm64-v8a-release.apk"><b>Download&nbsp;APK</b></a></td>
+    </tr>
+    <tr>
+      <td nowrap><code>CodeFort-v1.1-armeabi-v7a-release.apk</code></td>
+      <td nowrap><code>1.1</code>&nbsp;(<code>versionCode&nbsp;2</code>)</td>
+      <td nowrap><code>84.2&nbsp;MB</code>&nbsp;(<code>88,283,465</code>&nbsp;bytes)</td>
+      <td nowrap><code>armeabi-v7a</code>&nbsp;(32-bit&nbsp;ARM)</td>
+      <td nowrap>RSA-4096&nbsp;(APK&nbsp;Sig&nbsp;v2&nbsp;&amp;&nbsp;v3)</td>
+      <td nowrap><a href="https://github.com/mdikramhossainjoy/CodeFort/releases/download/v1.1/CodeFort-v1.1-armeabi-v7a-release.apk"><b>Download&nbsp;APK</b></a></td>
+    </tr>
+    <tr>
+      <td nowrap><code>CodeFort-v1.1-x86_64-release.apk</code></td>
+      <td nowrap><code>1.1</code>&nbsp;(<code>versionCode&nbsp;2</code>)</td>
+      <td nowrap><code>88.7&nbsp;MB</code>&nbsp;(<code>92,994,905</code>&nbsp;bytes)</td>
+      <td nowrap><code>x86_64</code>&nbsp;(Emulators&nbsp;/&nbsp;Chromebooks)</td>
+      <td nowrap>RSA-4096&nbsp;(APK&nbsp;Sig&nbsp;v2&nbsp;&amp;&nbsp;v3)</td>
+      <td nowrap><a href="https://github.com/mdikramhossainjoy/CodeFort/releases/download/v1.1/CodeFort-v1.1-x86_64-release.apk"><b>Download&nbsp;APK</b></a></td>
     </tr>
   </tbody>
 </table>
@@ -67,24 +83,26 @@ Download the signed universal Android APK from **[CodeFort v1.1 Release](../../r
 ### Install via ADB
 
 ```sh
-adb install CodeFort-v1.1-release.apk
+adb install CodeFort-v1.1-arm64-v8a-release.apk
 ```
 
 ### Sideload on Device
 
-1. Download **`CodeFort-v1.1-release.apk`** on Android `7.0` (API `24`) or newer.
+1. Download **`CodeFort-v1.1-arm64-v8a-release.apk`** (or match your device ABI) on Android `7.0` (API `24`) or newer.
 2. Open the APK from your browser or file manager and permit installation if prompted.
 3. Launch **CodeFort**, choose your canvas/accent preset, and connect **NVIDIA NIM** or any OpenAI-compatible API endpoint with your own key.
 
 ### Verify Integrity & Signature
 
 ```sh
-# 1. Verify APK SHA-256 checksum
-sha256sum CodeFort-v1.1-release.apk
-# Expected: ce1fbb0bda57df21017d819933a6d8e498db952a1c06593688fcb0fbb798ec51
+# 1. Verify APK SHA-256 checksums
+sha256sum CodeFort-v1.1-*-release.apk
+# 49096c084f39d2dfe0b7085da57b9bc8749c9ac3e69405f9ba01a0c8fa8620db  CodeFort-v1.1-arm64-v8a-release.apk
+# 4f8a45db6f00aaa52f80d5ad641efd43e8def4a4a99cd67adc4b2af5e9e6796a  CodeFort-v1.1-armeabi-v7a-release.apk
+# b6a54ea50b596b8909bd1b25a5cb87163364daa3f8bff077640b9be85b660b0b  CodeFort-v1.1-x86_64-release.apk
 
 # 2. Verify APK signing certificate with Android SDK apksigner
-apksigner verify --verbose --print-certs CodeFort-v1.1-release.apk
+apksigner verify --verbose --print-certs CodeFort-v1.1-arm64-v8a-release.apk
 # Expected Cert SHA-256: 670e0121f31276307f31ec71f8b765840d55fe8437bef420ee649857c85ed537
 ```
 
@@ -101,7 +119,7 @@ Every file, Git repository, SQLite conversation store, per-project AI memory gra
 1. **Workspace & Storage Layer** — Manages isolated per-project folders, ZIP/file imports, SAF exports, revertable turn checkpoints, and a recursive `FileObserver` watcher that auto-refreshes open tabs, file tree, Git status, and preview when shell scripts modify files.
 2. **Autonomous Agent Layer** — Runs multi-step **Agent**, **Ask**, and **Plan** loops with selectable reasoning depth, interactive approval gates for sensitive actions, contextual `SKILL.md` auto-activation, MCP external tools, and cross-session per-project memory.
 3. **Editor & Code Intelligence Layer** — Renders a custom native Jetpack Compose editor (`NativeCodeEditor`) with live diagnostics, cross-file workspace + keyword completions, multi-language formatting, clickable breakpoint tracing, side-by-side diffs, and an AI Refactor Studio.
-4. **Runtime, Terminal & Browser Layer** — Executes embedded **Python 3.12 (Pyodide WASM)**, **V8 JavaScript/Node**, **npm** package installs, pure-Kotlin **Git** workflows, **VT100/ANSI** terminal sessions + foreground daemons, and an integrated **Chromium WebView** preview + **Playwright** test bridge.
+4. **Runtime, Terminal & Browser Layer** — Executes self-contained native **Node.js 24.23.0 + npm 12.2.3 + esbuild 0.28.2**, **CPython 3.14.10 + pip 26.3**, **Git 2.56.1**, **ripgrep 16.0.0**, and **BusyBox 1.38.0** packaged directly inside the APK's executable `nativeLibraryDir`, plus JNI **PTY** **VT100/ANSI** terminal sessions + foreground daemons, and an integrated **Chromium WebView** preview + **Playwright** test bridge.
 
 ---
 
@@ -232,14 +250,14 @@ Every file, Git repository, SQLite conversation store, per-project AI memory gra
   </thead>
   <tbody>
     <tr>
-      <td nowrap><b>Python&nbsp;3.12&nbsp;&amp;&nbsp;JavaScript</b></td>
-      <td nowrap>Included</td>
-      <td nowrap>Embedded Pyodide WASM Python 3.12 (<code>pip</code>/<code>micropip</code>, native OkHttp <code>requests</code>), Chromium V8 JS/Node runner, <code>npm</code> tarball installer with SHA-1 checks, <code>.env</code> loading, and SQLite.</td>
+      <td nowrap><b>Native&nbsp;Python&nbsp;3.14&nbsp;&amp;&nbsp;Node&nbsp;24</b></td>
+      <td nowrap>Bundled&nbsp;Offline</td>
+      <td nowrap>Self-contained native binaries in APK <code>nativeLibraryDir</code> (W^X-safe on Android 10–16): <b>Node&nbsp;24.23.0</b>, <b>npm&nbsp;12.2.3</b>, <b>esbuild&nbsp;0.28.2-1</b>, <b>CPython&nbsp;3.14.10-2</b>&nbsp;+&nbsp;<code>pip</code>, <b>Git&nbsp;2.56.1-1</b>, <b>ripgrep&nbsp;16.0.0</b>, and <b>BusyBox&nbsp;1.38.0-1</b>&nbsp;with&nbsp;JNI&nbsp;PTY.</td>
     </tr>
     <tr>
-      <td nowrap><b>Optional&nbsp;ARM64&nbsp;Toolchain</b></td>
-      <td nowrap>Optional&nbsp;Download</td>
-      <td nowrap>First-run optional <code>arm64-v8a</code> package adds Node 24 &amp; <code>esbuild</code> from <a href="../../releases/tag/toolchain-v1"><code>toolchain-v1</code></a> while keeping universal embedded runtimes on all ABIs.</td>
+      <td nowrap><b>Offline&nbsp;Support&nbsp;Bundle</b></td>
+      <td nowrap>Bundled&nbsp;Offline</td>
+      <td nowrap>First-run local asset extraction installs Python stdlib/<code>pip</code>, <code>npm</code>&nbsp;CLI, <code>git-core</code>&nbsp;templates, and TLS CA certificates offline with zero required external binary downloads.</td>
     </tr>
     <tr>
       <td nowrap><b>VT100&nbsp;Terminal&nbsp;&amp;&nbsp;Daemons</b></td>
@@ -331,15 +349,15 @@ CodeFort enforces strict local-first device and workspace boundaries:
     </tr>
     <tr>
       <td nowrap><b>Supported&nbsp;ABIs</b></td>
-      <td nowrap><code>arm64-v8a</code>, <code>armeabi-v7a</code>, <code>x86</code>, <code>x86_64</code></td>
+      <td nowrap><code>arm64-v8a</code>, <code>armeabi-v7a</code>, <code>x86_64</code></td>
     </tr>
     <tr>
       <td nowrap><b>APK&nbsp;Size</b></td>
-      <td nowrap><code>3.30&nbsp;MB</code>&nbsp;(<code>3,456,343</code>&nbsp;bytes,&nbsp;R8-shrunk)</td>
+      <td nowrap><code>84.2&nbsp;MB</code>&ndash;<code>88.7&nbsp;MB</code>&nbsp;(ABI-split, self-contained native binaries + offline stdlib)</td>
     </tr>
     <tr>
       <td nowrap><b>Automated&nbsp;Verification</b></td>
-      <td nowrap><code>246</code>&nbsp;JVM/Robolectric&nbsp;unit&nbsp;tests&nbsp;(<code>0</code>&nbsp;failures;&nbsp;<code>3</code>&nbsp;Windows&nbsp;<code>/bin/sh</code>&nbsp;skips),&nbsp;<code>0</code>&nbsp;Kotlin&nbsp;warnings,&nbsp;<code>0</code>&nbsp;Android&nbsp;Lint&nbsp;errors</td>
+      <td nowrap><code>250</code>&nbsp;JVM/Robolectric&nbsp;unit&nbsp;tests&nbsp;(<code>0</code>&nbsp;failures;&nbsp;<code>3</code>&nbsp;Windows&nbsp;<code>/bin/sh</code>&nbsp;skips),&nbsp;<code>0</code>&nbsp;Kotlin&nbsp;warnings,&nbsp;<code>0</code>&nbsp;Android&nbsp;Lint&nbsp;errors</td>
     </tr>
   </tbody>
 </table>
@@ -352,7 +370,7 @@ Your source code never leaves your device unless you explicitly push to a remote
 
 1. Model API endpoints configured by you with your own key.
 2. External URLs, npm/PyPI registries, MCP servers, or browser pages explicitly requested by you or an approved tool call.
-3. Optional runtime artifact downloads (`toolchain-v1` ARM64 Node archive on GitHub Releases and Pyodide WebAssembly files from jsDelivr CDN).
+3. External runtime asset fetches only when explicitly triggered (for example, `npm`/`pip` package installs or fallback runtime repairs).
 4. Creator profile card bio/avatar display fetched from `https://github.com/mdikramhossainjoy`.
 
 CodeFort contains **zero analytics SDKs, zero telemetry, zero ads, and requires no user account**.
